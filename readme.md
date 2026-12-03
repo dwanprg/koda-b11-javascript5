@@ -2,7 +2,7 @@
 
 flowchart LR
 s@{ shape: sm-circ, label: "start" }
-init@{ shape: rect, label: "n = [30, 70, 90, 60, 50]<br>max = n[0]<br>min = n[0]<br>jumlah = 0<br>x = 0" }
+init@{ shape: rect, label: "n = [30, 70, 90, 60, 50]<br>max = 0<br>min = 0<br>jumlah = 0<br>x = 0" }
 condX@{ shape: diam, label: "x < n.length ?" }
 
     condMax@{ shape: diam, label: "n[x] > max ?" }
