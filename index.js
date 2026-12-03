@@ -1,7 +1,7 @@
 // membuat program hitung nilai max, min, average dengan perulangan
 let n = [30, 70, 80, 60, 50];
-let max = n[0];
-let min = n[0];
+let max = 0;
+let min = 0;
 let jumlah = 0;
 
 for (let x = 0; x < n.length; x++) {
