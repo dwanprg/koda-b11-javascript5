@@ -12,7 +12,7 @@ condX@{ shape: diam, label: "x < n.length ?" }
     setMin@{ shape: rect, label: "min = n[x]" }
 
     addJumlah@{ shape: rect, label: "jumlah += n[x]<br>x++" }
-    printRes@{ shape: lean-r, label: "Max, Min,<br>jumlah / n.length" }
+    printRes@{ shape: lean-r, label: "max, min,<br>jumlah / n.length" }
     e@{ shape: dbl-circ, label: "end" }
 
     s --> init --> condX
